@@ -49,6 +49,8 @@ Por separado, Codex comprobó la recuperación de una página fallida, la reutil
 
 Cuando terminé las pruebas autoricé el despliegue. Codex verificó en Vercel el catálogo, la redirección de `/carrito` a `/cart`, un enlace válido y uno inexistente, incluidas las recargas directas. Al final pedí organizar los cambios en commits por tema para facilitar la revisión. El historial se agrupó después de implementar.
 
-La validación fue web. Quedaron pendientes el teclado en pantalla y las áreas seguras en un teléfono físico, además de las escrituras simultáneas en navegadores sin Web Locks. Con más tiempo empezaría por probar en un teléfono real la búsqueda con el teclado abierto y el acceso a los controles del modal.
+También probé la aplicación en un teléfono físico. Los flujos que había revisado en Chrome funcionaron igual en el teléfono y no encontré problemas de uso.
+
+Con más tiempo probaría qué ocurre al editar el carrito desde dos pestañas a la vez en navegadores sin Web Locks. La prueba de edición simultánea se hizo en Chrome con Web Locks disponible.
 
 Lo que más valoro del proceso fue combinar mis pruebas con una revisión independiente. Mi captura permitió detectar un error visible con un único resultado. El revisor encontró un problema de inventario que requería cambiar los datos mientras el carrito ya tenía productos. Para cerrar cada caso pedí evidencia distinta.

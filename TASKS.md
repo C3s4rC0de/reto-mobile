@@ -27,7 +27,7 @@
 
 - [x] Corregir el aviso de resultados parciales, el contador singular, el nombre accesible de los diálogos y la persistencia entre pestañas. (C2–C4, C9)
 - [x] Ejecutar typecheck, lint, pruebas y exportación web. Consolidar las seis tandas y la evidencia por criterio en NOTES.md. (C1–C10, P1)
-- [ ] Comprobar el teclado en pantalla y las áreas seguras en un dispositivo móvil. (C6)
+- [x] Validar la experiencia móvil en un teléfono físico. El usuario confirmó que los flujos funcionaron igual que en web. (C6)
 - [x] Publicar con Vercel. Verificar enlaces directos y recarga. Registrar URL, resultados y pendientes en NOTES.md.
 
 ## P1. Enlace de producto
