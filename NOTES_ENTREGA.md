@@ -6,7 +6,7 @@
 
 ## Cómo trabajé con la IA
 
-Usé Codex con acceso al proyecto y a la terminal. Le delegué buena parte de la implementación, la escritura de pruebas, las verificaciones en navegador y el despliegue. Yo definí el alcance, revisé las propuestas, decidí qué cambiar y probé los flujos manualmente. También usé Codex para redactar estas notas a partir de la conversación, los archivos del proyecto y mis capturas.
+Usé Codex con acceso al proyecto y a la terminal. Le delegué buena parte de la implementación, la escritura de pruebas, las verificaciones en navegador y el despliegue. Yo definí el alcance, revisé las propuestas, decidí qué cambiar y probé los flujos manualmente.
 
 Mi primera instrucción terminó con «Todavía no implementes». Le pasé el enunciado, la API con sus modos de simulación, la plantilla y el límite de 120 minutos, incluida la publicación. Le pedí hasta tres preguntas con recomendaciones y que declarara los supuestos menores. Quería resolver pronto una ambigüedad importante. La experiencia tenía que ser móvil y el entregable tenía que abrirse desde una URL. Elegí React Native con Expo y TypeScript, con React Native Web para publicarlo en Vercel.
 
