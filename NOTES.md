@@ -30,12 +30,12 @@ El agente principal nombró los diálogos a partir de su encabezado, llevó el a
 | C3 | Confirmado en web local | **Usuario:** búsqueda por SKU de la página 2. **Agente:** búsqueda técnica con y sin marcas, indicador de progreso, resultados parciales y estado sin coincidencias tras completar la consulta. |
 | C4 | Confirmado en web local | **Usuario:** tras quitar un Patriot y recargar, quedaron dos Patriot de $5,799 y un Streamax de $4,139, con subtotal de $15,737. **Agente:** verificó altas, bajas, recarga, consulta con API bloqueada y cambios conservados en dos pestañas. |
 | C5 | Confirmado en web local | **Subagente:** caída controlada 2 → 1 → 0, persistencia y aviso. **Agente:** regresiones de límite de stock, pulsación con stock obsoleto y respuestas simuladas, fallidas o sin el producto. |
-| C6 | Parcial | **Usuario:** flujos a 360 px con emulación móvil. **Agente:** comprobó apertura y recarga de `/` y `/carrito` en la exportación local. Pendientes el dominio de Vercel y la validación física de teclado en pantalla y áreas seguras. |
+| C6 | Parcial | **Usuario:** flujos a 360 px con emulación móvil. **Agente:** comprobó apertura y recarga de `/` y `/carrito` en la exportación local. En Vercel se verificaron ambas rutas. Queda pendiente validar el teclado en pantalla y las áreas seguras en un teléfono físico. |
 | C7 | Confirmado en web local | **Agente:** registró una sola solicitud para una página compartida por listado y búsqueda, reutilizó páginas vigentes y observó solicitudes al recuperar conexión y foco tras vencer la caché. |
 | C8 | Confirmado en web local | **Usuario:** combinó el SKU con **En stock** y **Capacidad 2TB**. **Agente:** probó la selección y retirada de filtros, el estado sin coincidencias y el restablecimiento. |
 | C9 | Confirmado en web local | **Usuario:** el detalle del Patriot muestra imagen, precios, stock, especificaciones y desplazamiento a 360 px. **Agente:** verificó nombre accesible, Enter, Escape, devolución de foco y posición, y conservación de búsqueda y filtros. Jest comprobó valoraciones con datos controlados. |
 | C10 | Confirmado en web local | **Usuario:** capturas de los controles de cantidad del Patriot en el modal. **Agente:** agregó desde el modal, verificó el límite de inventario y la sincronización con tarjeta, contador y carrito. |
-| P1 | Confirmado en web local, pendiente en Vercel | **Usuario:** menú de compartir de macOS, enlace válido en incógnito y mensaje para ID inexistente. **Agente:** verificó copia, recarga, búsqueda de un producto de otra página y regreso al catálogo. |
+| P1 | Confirmado en web local y Vercel | **Usuario:** menú de compartir de macOS, enlace válido en incógnito y mensaje para ID inexistente. **Agente:** verificó copia, recarga, búsqueda de un producto de otra página y regreso al catálogo. |
 
 ## Verificación y URL
 
