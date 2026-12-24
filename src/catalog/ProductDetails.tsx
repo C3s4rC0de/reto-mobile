@@ -1,15 +1,18 @@
 import { Image, StyleSheet, Text, View } from 'react-native';
+import { getProductUrl, shareProduct } from '../adapters/productSharing';
 import { CartStockNotice } from '../cart/CartStockNotice';
 import { QuantityControl } from '../cart/QuantityControl';
 import { currency } from '../shared/currency';
 import { ModalPanel } from '../shared/ModalPanel';
 import { theme, ui } from '../shared/theme';
 import type { Product } from './model';
+import { ProductShareButton } from './ProductShareButton';
 
 export function ProductDetails({ product, onClose }: { product: Product; onClose: () => void }) {
   const { title, sku, picture, price, listPrice, discountPercent, stock, rating, attributes } =
     product;
   const discounted = discountPercent > 0;
+  const url = getProductUrl(product.id);
 
   return (
     <ModalPanel
@@ -44,6 +47,7 @@ export function ProductDetails({ product, onClose }: { product: Product; onClose
           </Text>
         )}
       </View>
+      {url && <ProductShareButton url={url} onShare={() => shareProduct(title, url)} />}
       {!!attributes?.length && (
         <View style={styles.specifications}>
           <Text style={ui.label} accessibilityRole="header">
