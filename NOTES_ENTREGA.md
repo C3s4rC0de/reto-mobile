@@ -2,6 +2,8 @@
 
 [Aplicación publicada en Vercel](https://reto-mobile.vercel.app)
 
+[Repositorio en GitHub](https://github.com/C3s4rC0de/reto-mobile)
+
 ## Cómo trabajé con la IA
 
 Usé Codex con acceso al proyecto y a la terminal. Le delegué buena parte de la implementación, la escritura de pruebas, las verificaciones en navegador y el despliegue. Yo definí el alcance, revisé las propuestas, decidí qué cambiar y probé los flujos manualmente. También usé Codex para redactar estas notas a partir de la conversación, los archivos del proyecto y mis capturas.
